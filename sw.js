@@ -1,6 +1,6 @@
 /* Amigos do Dag: guarda o app no celular para abrir sem internet.
    Ao publicar uma versão nova, aumente VERSAO. */
-const VERSAO = 'v17';
+const VERSAO = 'v29';
 const CACHE = 'amigos-do-dag-' + VERSAO;
 const ARQUIVOS = [
   './', './index.html', './avaliacao.html', './manifest.webmanifest',
